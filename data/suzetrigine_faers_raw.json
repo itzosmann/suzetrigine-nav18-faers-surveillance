@@ -1,0 +1,471 @@
+{
+  "generated_utc": "2026-12-01 21:18 UTC",
+  "faers_background_total": 21054159,
+  "suzetrigine_profile": {
+    "total": 1653,
+    "serious": 225,
+    "death": 12,
+    "hospitalization": 89,
+    "life_threatening": 12,
+    "disability": 11,
+    "male": 349,
+    "female": 709,
+    "sex_unknown": 0,
+    "top_pts": [
+      {
+        "term": "OFF LABEL USE",
+        "count": 249
+      },
+      {
+        "term": "PRURITUS",
+        "count": 190
+      },
+      {
+        "term": "RASH",
+        "count": 147
+      },
+      {
+        "term": "PARAESTHESIA",
+        "count": 111
+      },
+      {
+        "term": "NAUSEA",
+        "count": 104
+      },
+      {
+        "term": "DIZZINESS",
+        "count": 93
+      },
+      {
+        "term": "DRUG INEFFECTIVE",
+        "count": 82
+      },
+      {
+        "term": "MUSCLE SPASMS",
+        "count": 78
+      },
+      {
+        "term": "FATIGUE",
+        "count": 62
+      },
+      {
+        "term": "HEADACHE",
+        "count": 57
+      },
+      {
+        "term": "SOMNOLENCE",
+        "count": 53
+      },
+      {
+        "term": "DIARRHOEA",
+        "count": 48
+      },
+      {
+        "term": "INSOMNIA",
+        "count": 48
+      },
+      {
+        "term": "HYPOAESTHESIA",
+        "count": 47
+      },
+      {
+        "term": "PAIN",
+        "count": 47
+      },
+      {
+        "term": "FEELING ABNORMAL",
+        "count": 46
+      },
+      {
+        "term": "BURNING SENSATION",
+        "count": 39
+      },
+      {
+        "term": "URTICARIA",
+        "count": 34
+      },
+      {
+        "term": "DYSPNOEA",
+        "count": 32
+      },
+      {
+        "term": "VOMITING",
+        "count": 29
+      },
+      {
+        "term": "ABDOMINAL DISCOMFORT",
+        "count": 28
+      },
+      {
+        "term": "PALPITATIONS",
+        "count": 28
+      },
+      {
+        "term": "SKIN BURNING SENSATION",
+        "count": 26
+      },
+      {
+        "term": "ANXIETY",
+        "count": 24
+      },
+      {
+        "term": "ARTHRALGIA",
+        "count": 24
+      },
+      {
+        "term": "RASH PRURITIC",
+        "count": 24
+      },
+      {
+        "term": "FLUSHING",
+        "count": 23
+      },
+      {
+        "term": "BRAIN FOG",
+        "count": 22
+      },
+      {
+        "term": "CONSTIPATION",
+        "count": 22
+      },
+      {
+        "term": "ERYTHEMA",
+        "count": 21
+      },
+      {
+        "term": "ABDOMINAL PAIN UPPER",
+        "count": 20
+      },
+      {
+        "term": "CONFUSIONAL STATE",
+        "count": 20
+      },
+      {
+        "term": "FALL",
+        "count": 20
+      },
+      {
+        "term": "PAIN IN EXTREMITY",
+        "count": 20
+      },
+      {
+        "term": "PERIPHERAL SWELLING",
+        "count": 19
+      }
+    ]
+  },
+  "ror_signals": [
+    {
+      "term": "PARAESTHESIA",
+      "suz_count": 111,
+      "suz_pct": 6.72,
+      "faers_bg_count": 157482,
+      "faers_bg_pct": 0.748,
+      "ror": 9.558,
+      "ror_ci_low": 7.883,
+      "ror_ci_high": 11.589,
+      "prr": 8.983,
+      "chi2": 784.845,
+      "p_value": 1.0643485202130453e-172
+    },
+    {
+      "term": "BURNING SENSATION",
+      "suz_count": 39,
+      "suz_pct": 2.36,
+      "faers_bg_count": 70192,
+      "faers_bg_pct": 0.333,
+      "ror": 7.227,
+      "ror_ci_low": 5.26,
+      "ror_ci_high": 9.93,
+      "prr": 7.08,
+      "chi2": 198.154,
+      "p_value": 5.2806667776374997e-45
+    },
+    {
+      "term": "PRURITUS",
+      "suz_count": 190,
+      "suz_pct": 11.49,
+      "faers_bg_count": 384693,
+      "faers_bg_pct": 1.827,
+      "ror": 6.981,
+      "ror_ci_low": 6.001,
+      "ror_ci_high": 8.12,
+      "prr": 6.293,
+      "chi2": 855.872,
+      "p_value": 3.8450511896172244e-188
+    },
+    {
+      "term": "MUSCLE SPASMS",
+      "suz_count": 78,
+      "suz_pct": 4.72,
+      "faers_bg_count": 183707,
+      "faers_bg_pct": 0.873,
+      "ror": 5.628,
+      "ror_ci_low": 4.483,
+      "ror_ci_high": 7.065,
+      "prr": 5.41,
+      "chi2": 278.304,
+      "p_value": 1.7588084210564992e-62
+    },
+    {
+      "term": "SKIN BURNING SENSATION",
+      "suz_count": 26,
+      "suz_pct": 1.57,
+      "faers_bg_count": 71713,
+      "faers_bg_pct": 0.341,
+      "ror": 4.677,
+      "ror_ci_low": 3.174,
+      "ror_ci_high": 6.891,
+      "prr": 4.619,
+      "chi2": 70.366,
+      "p_value": 4.925338585093937e-17
+    },
+    {
+      "term": "RASH",
+      "suz_count": 147,
+      "suz_pct": 8.89,
+      "faers_bg_count": 436362,
+      "faers_bg_pct": 2.073,
+      "ror": 4.613,
+      "ror_ci_low": 3.894,
+      "ror_ci_high": 5.465,
+      "prr": 4.292,
+      "chi2": 375.532,
+      "p_value": 1.1689904871494746e-83
+    },
+    {
+      "term": "OFF LABEL USE",
+      "suz_count": 249,
+      "suz_pct": 15.06,
+      "faers_bg_count": 876518,
+      "faers_bg_pct": 4.163,
+      "ror": 4.084,
+      "ror_ci_low": 3.569,
+      "ror_ci_high": 4.673,
+      "prr": 3.619,
+      "chi2": 489.576,
+      "p_value": 1.762629815406731e-108
+    },
+    {
+      "term": "HYPOAESTHESIA",
+      "suz_count": 47,
+      "suz_pct": 2.84,
+      "faers_bg_count": 149827,
+      "faers_bg_pct": 0.712,
+      "ror": 4.084,
+      "ror_ci_low": 3.056,
+      "ror_ci_high": 5.459,
+      "prr": 3.996,
+      "chi2": 103.321,
+      "p_value": 2.8494844227238584e-24
+    },
+    {
+      "term": "SOMNOLENCE",
+      "suz_count": 53,
+      "suz_pct": 3.21,
+      "faers_bg_count": 201564,
+      "faers_bg_pct": 0.957,
+      "ror": 3.428,
+      "ror_ci_low": 2.607,
+      "ror_ci_high": 4.507,
+      "prr": 3.35,
+      "chi2": 85.822,
+      "p_value": 1.968451664457055e-20
+    },
+    {
+      "term": "PALPITATIONS",
+      "suz_count": 28,
+      "suz_pct": 1.69,
+      "faers_bg_count": 117224,
+      "faers_bg_pct": 0.557,
+      "ror": 3.078,
+      "ror_ci_low": 2.118,
+      "ror_ci_high": 4.472,
+      "prr": 3.043,
+      "chi2": 36.58,
+      "p_value": 1.46519351690292e-09
+    },
+    {
+      "term": "URTICARIA",
+      "suz_count": 34,
+      "suz_pct": 2.06,
+      "faers_bg_count": 167704,
+      "faers_bg_pct": 0.797,
+      "ror": 2.616,
+      "ror_ci_low": 1.862,
+      "ror_ci_high": 3.674,
+      "prr": 2.583,
+      "chi2": 31.655,
+      "p_value": 1.841368200343403e-08
+    },
+    {
+      "term": "FEELING ABNORMAL",
+      "suz_count": 46,
+      "suz_pct": 2.78,
+      "faers_bg_count": 239879,
+      "faers_bg_pct": 1.139,
+      "ror": 2.484,
+      "ror_ci_low": 1.853,
+      "ror_ci_high": 3.33,
+      "prr": 2.443,
+      "chi2": 38.196,
+      "p_value": 6.397476460995696e-10
+    },
+    {
+      "term": "DIZZINESS",
+      "suz_count": 93,
+      "suz_pct": 5.63,
+      "faers_bg_count": 499264,
+      "faers_bg_pct": 2.371,
+      "ror": 2.455,
+      "ror_ci_low": 1.991,
+      "ror_ci_high": 3.026,
+      "prr": 2.373,
+      "chi2": 74.247,
+      "p_value": 6.894312212835472e-18
+    },
+    {
+      "term": "INSOMNIA",
+      "suz_count": 48,
+      "suz_pct": 2.9,
+      "faers_bg_count": 266621,
+      "faers_bg_pct": 1.266,
+      "ror": 2.332,
+      "ror_ci_low": 1.75,
+      "ror_ci_high": 3.108,
+      "prr": 2.293,
+      "chi2": 34.153,
+      "p_value": 5.094625087292721e-09
+    },
+    {
+      "term": "ABDOMINAL DISCOMFORT",
+      "suz_count": 28,
+      "suz_pct": 1.69,
+      "faers_bg_count": 167909,
+      "faers_bg_pct": 0.798,
+      "ror": 2.144,
+      "ror_ci_low": 1.475,
+      "ror_ci_high": 3.114,
+      "prr": 2.124,
+      "chi2": 15.675,
+      "p_value": 7.519899906106865e-05
+    },
+    {
+      "term": "NAUSEA",
+      "suz_count": 104,
+      "suz_pct": 6.29,
+      "faers_bg_count": 792249,
+      "faers_bg_pct": 3.763,
+      "ror": 1.717,
+      "ror_ci_low": 1.408,
+      "ror_ci_high": 2.094,
+      "prr": 1.672,
+      "chi2": 28.495,
+      "p_value": 9.391684934519162e-08
+    },
+    {
+      "term": "HEADACHE",
+      "suz_count": 57,
+      "suz_pct": 3.45,
+      "faers_bg_count": 627593,
+      "faers_bg_pct": 2.981,
+      "ror": 1.162,
+      "ror_ci_low": 0.893,
+      "ror_ci_high": 1.514,
+      "prr": 1.157,
+      "chi2": 1.093,
+      "p_value": 0.2959162013574342
+    },
+    {
+      "term": "ANXIETY",
+      "suz_count": 24,
+      "suz_pct": 1.45,
+      "faers_bg_count": 284874,
+      "faers_bg_pct": 1.353,
+      "ror": 1.074,
+      "ror_ci_low": 0.718,
+      "ror_ci_high": 1.607,
+      "prr": 1.073,
+      "chi2": 0.058,
+      "p_value": 0.8092158139484102
+    },
+    {
+      "term": "FATIGUE",
+      "suz_count": 62,
+      "suz_pct": 3.75,
+      "faers_bg_count": 779362,
+      "faers_bg_pct": 3.702,
+      "ror": 1.014,
+      "ror_ci_low": 0.787,
+      "ror_ci_high": 1.307,
+      "prr": 1.013,
+      "chi2": 0.002,
+      "p_value": 0.9676935090765643
+    },
+    {
+      "term": "PAIN",
+      "suz_count": 47,
+      "suz_pct": 2.84,
+      "faers_bg_count": 614894,
+      "faers_bg_pct": 2.921,
+      "ror": 0.973,
+      "ror_ci_low": 0.728,
+      "ror_ci_high": 1.3,
+      "prr": 0.974,
+      "chi2": 0.013,
+      "p_value": 0.909697092710809
+    },
+    {
+      "term": "DIARRHOEA",
+      "suz_count": 48,
+      "suz_pct": 2.9,
+      "faers_bg_count": 646162,
+      "faers_bg_pct": 3.069,
+      "ror": 0.945,
+      "ror_ci_low": 0.709,
+      "ror_ci_high": 1.259,
+      "prr": 0.946,
+      "chi2": 0.101,
+      "p_value": 0.7503254489547132
+    },
+    {
+      "term": "DRUG INEFFECTIVE",
+      "suz_count": 82,
+      "suz_pct": 4.96,
+      "faers_bg_count": 1319262,
+      "faers_bg_pct": 6.266,
+      "ror": 0.781,
+      "ror_ci_low": 0.625,
+      "ror_ci_high": 0.975,
+      "prr": 0.792,
+      "chi2": 4.576,
+      "p_value": 0.03241702597431879
+    },
+    {
+      "term": "VOMITING",
+      "suz_count": 29,
+      "suz_pct": 1.75,
+      "faers_bg_count": 470649,
+      "faers_bg_pct": 2.235,
+      "ror": 0.781,
+      "ror_ci_low": 0.541,
+      "ror_ci_high": 1.127,
+      "prr": 0.785,
+      "chi2": 1.537,
+      "p_value": 0.21504682248739818
+    },
+    {
+      "term": "DYSPNOEA",
+      "suz_count": 32,
+      "suz_pct": 1.94,
+      "faers_bg_count": 566653,
+      "faers_bg_pct": 2.691,
+      "ror": 0.714,
+      "ror_ci_low": 0.503,
+      "ror_ci_high": 1.013,
+      "prr": 0.719,
+      "chi2": 3.32,
+      "p_value": 0.06842435601904531
+    }
+  ]
+}
